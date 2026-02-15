@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur de Devises</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="converter-card">
+            <h1>💱 Convertisseur de Devises</h1>
+            <p class="subtitle">Convertissez instantanément vos devises préférées</p>
+            
+            <form id="converter-form">
+                <div class="form-group">
+                    <label for="amount">Montant</label>
+                    <input type="number" id="amount" placeholder="Entrez le montant" value="1" min="0" step="0.01" required>
+                </div>
+                
+                <div class="currency-row">
+                    <div class="form-group">
+                        <label for="from-currency">De</label>
+                        <select id="from-currency">
+                            <option value="USD">USD - Dollar américain</option>
+                            <option value="EUR" selected>EUR - Euro</option>
+                            <option value="GBP">GBP - Livre sterling</option>
+                            <option value="MAD">MAD - Dirham marocain</option>
+                            <option value="JPY">JPY - Yen japonais</option>
+                            <option value="CAD">CAD - Dollar canadien</option>
+                            <option value="AUD">CAD - Dollar australien</option>
+                            <option value="CHF">CHF - Franc suisse</option>
+                            <option value="CNY">CNY - Yuan chinois</option>
+                            <option value="INR">INR - Roupie indienne</option>
+                            <option value="MXN">MXN - Peso mexicain</option>
+                            <option value="BRL">BRL - Real brésilien</option>
+                            <option value="KRW">KRW - Won sud-coréen</option>
+                            <option value="SGD">SGD - Dollar de Singapour</option>
+                            <option value="HKD">HKD - Dollar de Hong Kong</option>
+                            <option value="NOK">NOK - Couronne norvégienne</option>
+                            <option value="SEK">SEK - Couronne suédoise</option>
+                            <option value="DKK">DKK - Couronne danoise</option>
+                            <option value="NZD">NZD - Dollar néo-zélandais</option>
+                            <option value="ZAR">ZAR - Rand sud-africain</option>
+                        </select>
+                    </div>
+                    
+                    <button type="button" id="swap-btn" class="swap-btn" title="Échanger les devises">⇄</button>
+                    
+                    <div class="form-group">
+                        <label for="to-currency">Vers</label>
+                        <select id="to-currency">
+                            <option value="USD" selected>USD - Dollar américain</option>
+                            <option value="EUR">EUR - Euro</option>
+                            <option value="GBP">GBP - Livre sterling</option>
+                            <option value="MAD">MAD - Dirham marocain</option>
+                            <option value="JPY">JPY - Yen japonais</option>
+                            <option value="CAD">CAD - Dollar canadien</option>
+                            <option value="AUD">CAD - Dollar australien</option>
+                            <option value="CHF">CHF - Franc suisse</option>
+                            <option value="CNY">CNY - Yuan chinois</option>
+                            <option value="INR">INR - Roupie indienne</option>
+                            <option value="MXN">MXN - Peso mexicain</option>
+                            <option value="BRL">BRL - Real brésilien</option>
+                            <option value="KRW">KRW - Won sud-coréen</option>
+                            <option value="SGD">SGD - Dollar de Singapour</option>
+                            <option value="HKD">HKD - Dollar de Hong Kong</option>
+                            <option value="NOK">NOK - Couronne norvégienne</option>
+                            <option value="SEK">SEK - Couronne suédoise</option>
+                            <option value="DKK">DKK - Couronne danoise</option>
+                            <option value="NZD">NZD - Dollar néo-zélandais</option>
+                            <option value="ZAR">ZAR - Rand sud-africain</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button type="submit" class="convert-btn">Convertir</button>
+            </form>
+            
+            <div id="result" class="result">
+                <span class="result-label">Résultat :</span>
+                <span class="result-value">--</span>
+            </div>
+            
+            <div class="rate-info">
+                <p id="rate-display">Taux de change: --</p>
+                <p id="last-update" class="last-update">Dernière mise à jour: --</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
